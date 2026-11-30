@@ -25,6 +25,7 @@ require 'nvim-treesitter.config'.setup {
     'ruby',
     'sql',
     'terraform',
+    'hcl',
     'tsv',
     'vim',
     'vimdoc',

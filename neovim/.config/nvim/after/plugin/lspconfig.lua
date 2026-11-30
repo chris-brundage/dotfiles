@@ -92,6 +92,7 @@ mason_lspconfig.setup {
     'jsonls',
     'phpactor',
     'terraformls',
+    'terragrunt_ls',
     'tflint',
     'sqlls',
     'yamlls',
@@ -201,6 +202,13 @@ vim.lsp.config('ruff', {
 
 vim.lsp.config('terraformls', {
   filetypes = { 'terraform', 'hcl' },
+  experimentalFeatures = {
+    prefillRequiredFields = true
+  }
+})
+
+vim.lsp.config('terragrunt_ls', {
+  filetypes = { 'terragrunt' },
   experimentalFeatures = {
     prefillRequiredFields = true
   }
