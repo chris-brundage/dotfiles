@@ -72,9 +72,6 @@ null_ls.setup {
 
 local python_utils = require('cbrundage.util.python')
 
--- Setup neovim lua configuration
-require('neodev').setup()
-
 require('mason').setup()
 -- Ensure the servers above are installed
 local mason_lspconfig = require 'mason-lspconfig'
